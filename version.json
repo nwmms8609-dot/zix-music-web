@@ -1,6 +1,6 @@
 {
-  "versionCode": 190,
-  "versionName": "1.9",
+  "versionCode": 200,
+  "versionName": "2.0",
   "apkUrl": "https://nwmms8609-dot.github.io/zix-music-web/zix-music.apk",
-  "notes": "נגן YouTube קטן יותר מעל המיני-נגן, ותיקון כותרות שירים שהופיעו עם &amp; במקום &."
+  "notes": "פאנל חדש: שירים בוט — חיפוש דרך בוט בטרמינל של המנהל וניגון ברקע עם מסך כבוי. כשהבוט כבוי הפאנל מושבת."
 }
