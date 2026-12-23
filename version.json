@@ -1,6 +1,6 @@
 {
-  "versionCode": 201,
-  "versionName": "2.0.1",
+  "versionCode": 210,
+  "versionName": "2.1",
   "apkUrl": "https://nwmms8609-dot.github.io/zix-music-web/zix-music.apk",
-  "notes": "פאנל שירים בוט מחובר: הבוט רץ בטרמינל של המנהל, חיפוש וניגון ברקע עם מסך כבוי. כשהבוט כבוי הפאנל מושבת."
+  "notes": "פאנל שירים בוט: תוצאות YouTube רשמיות מעל 30 שניות בנגן הרשמי, לצד Audius מלא ו-Apple 30 שניות. כשהבוט כבוי: המערכת מושבתת כרגע על ידי המנהלים."
 }
