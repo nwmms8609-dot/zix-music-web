@@ -1,6 +1,6 @@
 {
-  "versionCode": 170,
-  "versionName": "1.7",
+  "versionCode": 180,
+  "versionName": "1.8",
   "apkUrl": "https://nwmms8609-dot.github.io/zix-music-web/zix-music.apk",
-  "notes": "נגן YouTube נבנה מחדש עם ספריית הנגן הרשמית, כחלק מעוצב וקומפקטי מכרטיס המוזיקה. בלי מלבן שחור ובלי דילוגים בין שירים."
+  "notes": "מסך נגן נקי בלי כפילות, נגן YouTube קומפקטי, ו-Audius מנגן עכשיו גם ברקע עם התראה ופקדים."
 }
