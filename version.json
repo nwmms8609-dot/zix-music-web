@@ -1,6 +1,6 @@
 {
-  "versionCode": 180,
-  "versionName": "1.8",
+  "versionCode": 190,
+  "versionName": "1.9",
   "apkUrl": "https://nwmms8609-dot.github.io/zix-music-web/zix-music.apk",
-  "notes": "מסך נגן נקי בלי כפילות, נגן YouTube קומפקטי, ו-Audius מנגן עכשיו גם ברקע עם התראה ופקדים."
+  "notes": "נגן YouTube קטן יותר מעל המיני-נגן, ותיקון כותרות שירים שהופיעו עם &amp; במקום &."
 }
