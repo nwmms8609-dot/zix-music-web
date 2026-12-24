@@ -1,6 +1,8 @@
 {
-  "versionCode": 240,
-  "versionName": "2.4",
+  "versionCode": 250,
+  "versionName": "2.5",
+  "mandatory": true,
+  "minSupportedVersionCode": 250,
   "apkUrl": "https://nwmms8609-dot.github.io/zix-music-web/zix-music.apk",
-  "notes": "הגבלת חיפוש למשתמשים רגילים: עד 10 חיפושי YouTube בכל 5 דקות. Audius חינם בלי הגבלה, מנהל ומנוי בלי הגבלה."
+  "notes": "עדכון חובה: הגבלת חיפוש למשתמשים רגילים (עד 10 חיפושי YouTube בכל 5 דקות), Audius חינם בלי הגבלה, מנהל ומנוי בלי הגבלה."
 }
