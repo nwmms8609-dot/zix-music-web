@@ -1,6 +1,6 @@
 {
-  "versionCode": 210,
-  "versionName": "2.1",
+  "versionCode": 230,
+  "versionName": "2.3",
   "apkUrl": "https://nwmms8609-dot.github.io/zix-music-web/zix-music.apk",
-  "notes": "פאנל שירים בוט: תוצאות YouTube רשמיות מעל 30 שניות בנגן הרשמי, לצד Audius מלא ו-Apple 30 שניות. כשהבוט כבוי: המערכת מושבתת כרגע על ידי המנהלים."
+  "notes": "אייקון חדש ומקצועי. הוסרו תצוגות 30 השניות ופאנל שירים בוט. נשארו Audius חינם ו-YouTube בנגן הרשמי."
 }
