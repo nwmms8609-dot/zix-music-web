@@ -1,6 +1,6 @@
 {
-  "versionCode": 230,
-  "versionName": "2.3",
+  "versionCode": 240,
+  "versionName": "2.4",
   "apkUrl": "https://nwmms8609-dot.github.io/zix-music-web/zix-music.apk",
-  "notes": "אייקון חדש ומקצועי. הוסרו תצוגות 30 השניות ופאנל שירים בוט. נשארו Audius חינם ו-YouTube בנגן הרשמי."
+  "notes": "הגבלת חיפוש למשתמשים רגילים: עד 10 חיפושי YouTube בכל 5 דקות. Audius חינם בלי הגבלה, מנהל ומנוי בלי הגבלה."
 }
